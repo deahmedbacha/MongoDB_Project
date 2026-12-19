@@ -3,7 +3,7 @@
 **Références :** `J1-08` · `J2-09` · `J3-09`  
 **Projet :** API & Data Pipeline QueenBee (suivi apicole connecté — Sénégal, Côte d'Ivoire, Cameroun)  
 **Architecture :** Polyglotte (**PostgreSQL 16**, **MongoDB 7**, **Redis 7**) exposée via **FastAPI**  
-**Équipe :** Firas AYADI, Djamel Edinne Bacha, ENBRAHIM Yaya, Mohamed Mohamedhen  
+**Équipe :** AYADI Firas, AHMED BACHA Djamel Eddine, BENBRAHIM Mohammed, YAYA Mohamedhen  
 
 ---
 
